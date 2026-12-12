@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xotic_omnitech:block/xotic_atm"
+    },
+    "facing=east": {
+      "model": "xotic_omnitech:block/xotic_atm",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xotic_omnitech:block/xotic_atm",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xotic_omnitech:block/xotic_atm",
+      "y": 270
+    }
+  }
+}

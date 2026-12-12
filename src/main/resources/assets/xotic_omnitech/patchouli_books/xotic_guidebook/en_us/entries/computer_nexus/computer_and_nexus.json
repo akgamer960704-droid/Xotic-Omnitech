@@ -1,0 +1,19 @@
+{
+  "name": "Computer Power, Live CRT & Nexus",
+  "icon": "xotic_omnitech:xotic_computer",
+  "category": "xotic_omnitech:computer_nexus",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Power & Live CRT Lifecycle:$() Computers start switched off. Right-click to power on and log into your Xotic Account. Closing with $(b)Esc$() leaves the Computer awake and renders a live in-world CRT preview of your last screen right onto the monitor block. Choose $(b)Start -> Shut Down$() to power off and require login again."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Dual-Mode Nexus Connect (20-Block Cap):$()$(li)$(b)Virtual Machine UI Slot:$() Drop any self-contained BlockItem in Nexus Settings to host and tick it inside the hidden chunk-loaded $(b)xotic_omnitech:nexus_chamber$() dimension.$(li)$(b)Remote World Link:$() Shift+Right-Click any wired/multiblock machine with $(b)The Remote$(), then Right-Click a Computer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Block GUIs open inside a draggable, closable OS window within the ~94% ceramic CRT bezel. When $(b)JEI$() is installed, the optional JEI side app appears automatically for desktop recipe browsing and side-by-side crafting with open Nexus GUIs."
+    }
+  ]
+}

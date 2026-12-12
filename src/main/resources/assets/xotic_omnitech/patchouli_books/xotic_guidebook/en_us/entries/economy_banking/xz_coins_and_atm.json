@@ -1,0 +1,19 @@
+{
+  "name": "XZ Coins, ATM Cards & Loans",
+  "icon": "xotic_omnitech:xotic_atm_card",
+  "category": "xotic_omnitech:economy_banking",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Earn $(b)XZ Coins$() immediately without needing an ATM Card: $(li)+5 XZ Neutral Mob $(li)+20 XZ Passive Mob $(li)+50 XZ Hostile Mob $(li)+1,000 XZ Boss Mob $(li)+1 XZ per 100% naturally grown mature crop (bonemeal or modded growth boosts pay 0)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Visit a minimal windowless $(b)Village ATM Kiosk$() to register your single $(b)atm_card(<PlayerName>)$(). Equip it in the $(b)Curios [ATM Card]$() slot to spend coins and unlock the ATM Item Exchange. Hold it in hand and Right-Click a player to send a $(b)Gift$() or $(b)Loan Contract$() (with optional Strict Default death + Slot-1-only lock)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(c)ATM Theft Security:$() Breaking an ATM requires a Diamond Pickaxe+ and deploys $(b)2 Enforcer Iron Golems$() (2x HP/ATK/DEF, 0 drops, teleport pursuit, breaks blocks including $(b)Obsidian$()) while permanently banning you from trading in that village only."
+    }
+  ]
+}

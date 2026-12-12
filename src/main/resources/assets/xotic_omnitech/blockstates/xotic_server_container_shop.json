@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xotic_omnitech:block/xotic_server_container_shop"
+    },
+    "facing=east": {
+      "model": "xotic_omnitech:block/xotic_server_container_shop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xotic_omnitech:block/xotic_server_container_shop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xotic_omnitech:block/xotic_server_container_shop",
+      "y": 270
+    }
+  }
+}

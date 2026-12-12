@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "xotic_omnitech:item/xotic_atm_card"
+  }
+}

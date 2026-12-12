@@ -1,0 +1,17 @@
+{
+  "name": "Shared Xotic Accounts & Crafting",
+  "icon": "xotic_omnitech:xotic_computer",
+  "category": "xotic_omnitech:getting_started",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Xotic Accounts$() sync seamlessly across every $(b)Xotic Smartphone$() and $(b)Xotic Desktop Computer$() in your world. Any player may create multiple accounts; passwords are always masked with $(b)*$() and stored as SHA-256 hashes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "xotic_omnitech:xotic_computer",
+      "recipe2": "xotic_omnitech:xotic_remote",
+      "title": "Core Hardware Recipes"
+    }
+  ]
+}

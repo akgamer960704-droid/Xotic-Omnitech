@@ -1,0 +1,21 @@
+# Xotic Omnitech MTL
+newmtl mat_main
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+d 1.0
+map_Kd xotic_omnitech:block/xotic_server_container_shop
+
+newmtl mat_screen
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+d 1.0
+map_Kd xotic_omnitech:block/xotic_server_screen_anim
+
+newmtl mat_scope
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+d 1.0
+map_Kd xotic_omnitech:block/xotic_server_scope_anim

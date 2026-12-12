@@ -1,0 +1,92 @@
+{
+  "computer_power_on": {
+    "subtitle": "subtitles.xotic_omnitech.computer_power_on",
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/activate",
+        "pitch": 1.35,
+        "volume": 0.7
+      }
+    ]
+  },
+  "computer_power_off": {
+    "subtitle": "subtitles.xotic_omnitech.computer_power_off",
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/deactivate",
+        "pitch": 1.15,
+        "volume": 0.7
+      }
+    ]
+  },
+  "atm_beep": {
+    "subtitle": "subtitles.xotic_omnitech.atm_beep",
+    "sounds": [
+      {
+        "name": "minecraft:note/bit",
+        "pitch": 1.4,
+        "volume": 0.6
+      }
+    ]
+  },
+  "drone_hum": {
+    "subtitle": "subtitles.xotic_omnitech.drone_hum",
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/ambient",
+        "pitch": 1.6,
+        "volume": 0.45
+      }
+    ]
+  },
+  "helicopter_rotor": {
+    "subtitle": "subtitles.xotic_omnitech.helicopter_rotor",
+    "sounds": [
+      {
+        "name": "minecraft:mob/enderdragon/wings",
+        "pitch": 1.35,
+        "volume": 0.9
+      }
+    ]
+  },
+  "package_unlock": {
+    "subtitle": "subtitles.xotic_omnitech.package_unlock",
+    "sounds": [
+      {
+        "name": "minecraft:random/orb",
+        "pitch": 1.25,
+        "volume": 0.85
+      }
+    ]
+  },
+  "phone_ring": {
+    "subtitle": "subtitles.xotic_omnitech.phone_ring",
+    "sounds": [
+      {
+        "name": "minecraft:note/chime",
+        "pitch": 1.5,
+        "volume": 1.0
+      }
+    ]
+  },
+  "camera_shutter": {
+    "subtitle": "subtitles.xotic_omnitech.camera_shutter",
+    "sounds": [
+      {
+        "name": "minecraft:random/click",
+        "pitch": 1.8,
+        "volume": 0.8
+      }
+    ]
+  },
+  "dna_extract": {
+    "subtitle": "subtitles.xotic_omnitech.dna_extract",
+    "sounds": [
+      {
+        "name": "minecraft:item/bottle/fill",
+        "pitch": 1.2,
+        "volume": 0.9
+      }
+    ]
+  }
+}

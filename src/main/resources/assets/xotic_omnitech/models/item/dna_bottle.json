@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "xotic_omnitech:item/dna_bottle",
+    "layer1": "xotic_omnitech:item/dna_bottle_overlay"
+  }
+}

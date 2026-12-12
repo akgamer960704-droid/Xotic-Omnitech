@@ -1,0 +1,15 @@
+{
+  "name": "Server Container Shop (Creative)",
+  "icon": "xotic_omnitech:xotic_server_container_shop",
+  "category": "xotic_omnitech:server_shop",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place and open the $(b)Server Container Shop$() in Creative Mode to edit the single global world catalog shared across all ATM Machines, Computers, and Smartphones."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Supports $(b)Buy$() (Xotic Omnitech or Server Market, Drone or Helicopter delivery), $(b)Sell$() (ATM Item Exchange), and $(b)Creatures$() (Computer-exclusive Creature Marketplace) tabs with built-in registry search and optional JEI drag-and-drop."
+    }
+  ]
+}

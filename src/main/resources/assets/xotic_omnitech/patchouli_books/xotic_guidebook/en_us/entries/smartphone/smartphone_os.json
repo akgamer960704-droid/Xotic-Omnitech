@@ -1,0 +1,19 @@
+{
+  "name": "Smartphone OS, 3D Camera & 28 Apps",
+  "icon": "xotic_omnitech:xotic_smartphone",
+  "category": "xotic_omnitech:smartphone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every $(b)Wandering Trader$() carries a guaranteed $(b)Xotic Smartphone$() trade (64 Emeralds + 1,000 XZ Coins with an equipped Curios ATM Card). Press $(b)Esc$() to close while saving your active app for instant resume, and $(b)Shift + Backspace$() to go Back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Core Dock (5):$() Camera (3D spyglass viewfinder with Photo/Video/Panorama/Selfie Fun Mode), GPS (2D/3D terrain map, Portal Calc & Waypoints), Settings (Center, incl. Beta 100% Recharge), XHub (12 downloadable apps), XoticBay."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Utilities & Inbuilt (11):$() Gallery (+ Import from local disk), Calculator (64/16 Stack Converter), Clock, Calendar (Loan due dates in red), Notepad (+Coords), Guidebook, Contacts, Weather & Radar (Slime Chunks), BioScan, Torch Pro (off-hand flashlight), XGuard.$(br)$(b)XHub (12):$() XoticBank, XChat, Nexus Mobile (5-block cap), XTrade, Mob Dex, Bounty Tracker, XMusic (0 inbuilt, max 10 local .mp3), Craft Companion, XPlay, XoticVault, CCTV Viewer (5-cam cap), BuildCalc."
+    }
+  ]
+}

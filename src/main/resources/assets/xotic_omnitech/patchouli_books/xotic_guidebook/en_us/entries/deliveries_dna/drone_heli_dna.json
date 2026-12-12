@@ -1,0 +1,19 @@
+{
+  "name": "Drone, Helicopter & Apex Mob DNA",
+  "icon": "xotic_omnitech:dna_bottle",
+  "category": "xotic_omnitech:deliveries_dna",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "All XoticBay and Creature Marketplace deliveries require the $(b)Overworld$() and an unobstructed $(b)open sky$() at the delivery coordinates. Vehicles fly in from the horizon over 5 minutes (6,000 ticks) and unlock with your Xotic Account password."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Delivery Drone:$() Drops a hinged passcode package for small items.$(br)$(b)Heavy-Lift Helicopter:$() Cruises at build height (Y = 316) and lowers cargo via 3D steel winch chains. $(b)Item Containers$() place BlockItems directly on the ground (mine with $(b)Diamond Pickaxe+$())."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(b)Apex Creature Cage & Mob DNA:$() Releases 2x HP & 2x strength hyper-hostile creatures with a $(b)10-second spawn stun$(), no block breaking, and no drops. At 0 HP they enter a $(b)30-second knockout$() with spinning golden stars \u2014 right-click with $(b)Glass Bottles$() to extract universal vanilla/modded $(b)Mob DNA Bottles$() (despawns at 15 bottles or timeout; hard cap 16)."
+    }
+  ]
+}

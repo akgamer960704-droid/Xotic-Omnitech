@@ -1,0 +1,10 @@
+{
+  "name": "Xotic Omnitech Guidebook",
+  "landing_text": "Official Beta v0.1 manual for $(b)Xotic Omnitech$() by Xotic Studioz. Covers Accounts, XZ Coins & ATM Banking, Server Container Shop, Xotic Smartphone (28 Apps), Xotic Desktop Computer & Dual-Mode Nexus Connect, and Drone/Helicopter Deliveries & Mob DNA Extraction.",
+  "version": 1,
+  "creative_tab": "xotic_omnitech:xotic_omnitech_tab",
+  "use_resource_pack": true,
+  "dont_generate_book": true,
+  "show_progress": false,
+  "book_texture": "patchouli:textures/gui/book_cyan.png"
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.xoticstudioz.omnitech.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "xotic_omnitech.refmap.json",
+  "mixins": [
+    "XoticAbstractContainerMenuMixin",
+    "XoticServerPlayerMixin",
+    "XoticServerGamePacketListenerMixin",
+    "XoticCropBlockMixin"
+  ],
+  "client": [
+    "XoticAbstractContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

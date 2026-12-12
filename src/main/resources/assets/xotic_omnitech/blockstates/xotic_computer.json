@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "xotic_omnitech:block/xotic_computer_off"
+    },
+    "facing=east,powered=false": {
+      "model": "xotic_omnitech:block/xotic_computer_off",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "xotic_omnitech:block/xotic_computer_off",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "xotic_omnitech:block/xotic_computer_off",
+      "y": 270
+    },
+    "facing=north,powered=true": {
+      "model": "xotic_omnitech:block/xotic_computer"
+    },
+    "facing=east,powered=true": {
+      "model": "xotic_omnitech:block/xotic_computer",
+      "y": 90
+    },
+    "facing=south,powered=true": {
+      "model": "xotic_omnitech:block/xotic_computer",
+      "y": 180
+    },
+    "facing=west,powered=true": {
+      "model": "xotic_omnitech:block/xotic_computer",
+      "y": 270
+    }
+  }
+}
