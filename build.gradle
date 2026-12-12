@@ -74,8 +74,8 @@ dependencies {
     implementation fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}")
 
     // Optional soft-compat: JEI API (compile-only; guarded by ModList.get().isLoaded("jei"))
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-common-api:${jei_version}")
     compileOnly fg.deobf("mezz.jei:jei-1.20.1-forge-api:${jei_version}")
-}
 
 tasks.named('processResources', ProcessResources).configure {
     var replaceProperties = [
